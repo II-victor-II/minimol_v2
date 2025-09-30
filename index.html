@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Fusionada: Abarrotes y Admin</title>
+    <link rel="stylesheet" href="css/Style.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>minimol Fusion</h1>
+        <nav>
+            <a href="#" id="mode-user-web2">Modo Usuario (Abarrotes)</a>
+            <a href="#" id="mode-admin-web1">Modo Admin (Tech)</a>
+            <a href="#" id="mode-back" style="display:none;">Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="mode-selection">
+            <h2>Selecciona un modo</h2>
+            <p>Elige si quieres entrar como **Usuario** (Tienda de Abarrotes) o como **Administrador** (Gestión Tech).</p>
+        </section>
+
+        <section id="products-section-web2" style="display:none;" class="web2-app-container">
+            <header class="top-web2">
+                <div class="brand">Tienda de Abarrotes</div>
+                <div class="header-controls-web2">
+                    <input id="search-web2" placeholder="Buscar productos..." />
+                    <select id="price-filter-web2">
+                        <option value="all">Todos los precios</option>
+                        <option value="cheap">Baratos (< $2)</option>
+                        <option value="mid">Medios ($2 - $3.5)</option>
+                        <option value="exp">Caros (> $3.5)</option>
+                    </select>
+                    <select id="category-filter-web2">
+                        <option value="all">Todas las categorías</option>
+                    </select>
+                    <div class="result-count" id="result-count-web2"></div>
+                </div>
+            </header>
+
+            <div class="web2-main-content">
+                <section id="catalog-web2" class="grid-web2"></section>
+            </div>
+            
+            <button id="cart-toggle-web2" class="cart-toggle-web2">
+                Carrito <span id="cart-count-web2">0</span>
+            </button>
+
+            <aside id="cart-web2-panel" class="cart-web2" aria-hidden="true">
+                <div class="cart-header-web2">
+                    <h3>Carrito (Abarrotes)</h3>
+                    <button id="cart-close-web2" class="btn-ghost-web2">Cerrar</button>
+                </div>
+                <div id="cart-list-web2"></div>
+                <div id="cart-total-web2" class="cart-total-web2">Total: $0.00</div>
+                <div class="cart-actions-web2">
+                    <button id="clear-cart-web2" class="btn-web2 ghost-web2">Vaciar</button>
+                    <button id="checkout-web2" class="btn-web2 primary-web2">Pagar</button>
+                </div>
+            </aside>
+
+            <div id="cart-backdrop-web2" class="backdrop-web2" hidden></div>
+            <div id="toast-container-web2" class="toast-container-web2" aria-live="polite"></div>
+        </section>
+
+        <section id="admin-section-web1" style="display:none;">
+            <h2>Panel de Administración (Tech)</h2>
+            <h3>Gestionar Productos</h3>
+            <form id="admin-form-web1">
+                <input type="hidden" id="product-id-web1">
+                <label for="product-name-web1">Nombre:</label>
+                <input type="text" id="product-name-web1" required>
+                <br>
+                <label for="product-price-web1">Precio:</label>
+                <input type="number" id="product-price-web1" step="0.01" required>
+                <br>
+                <label for="product-stock-web1">Stock:</label>
+                <input type="number" id="product-stock-web1" step="1" required>
+                <br>
+                <button type="submit" id="add-edit-btn-web1">Agregar Producto</button>
+            </form>
+            <table id="admin-product-list-web1">
+                <thead>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="js/Script.js"></script>
+</body>
+</html>

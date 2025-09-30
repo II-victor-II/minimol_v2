@@ -1,0 +1,131 @@
+/* ================================================= */
+/* === ESTILOS BASE Y WEB 1 (Tech/Admin) === */
+/* ================================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Fondo blanco */
+    color: #333;
+}
+header {
+    background-color: #06b6d4; /* Color azul cian para el banner */
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+main {
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+section {
+    background-color: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+/* Estilos del Admin (Web 1) */
+#admin-product-list-web1 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+#admin-product-list-web1, th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+#admin-product-list-web1 img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+}
+/* Botones de Web 1 */
+#admin-section-web1 button, #admin-form-web1 button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: #06b6d4; 
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+#admin-section-web1 button:hover, #admin-form-web1 button:hover {
+    background-color: #0588a4; 
+}
+
+
+/* ================================================= */
+/* === ESTILOS WEB 2 (Abarrotes) - AISLADOS con -web2 === */
+/* ================================================= */
+
+:root{
+    --bg-web2:#f7f7f8;
+    --card-web2:#fff;
+    --muted-web2:#666;
+    --accent-web2:#2b6cb0;
+}
+#products-section-web2 {
+    /* Reiniciar estilos de sección para Web 2 */
+    padding: 0;
+    box-shadow: none;
+    background: var(--bg-web2);
+    color:#111;
+}
+
+.top-web2{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:linear-gradient(90deg,#fff, #fafafa);position:sticky;top:0;z-index:6; margin-bottom: 1rem;}
+.header-controls-web2{display:flex;gap:8px;align-items:center}
+.header-controls-web2 input{padding:8px;border-radius:8px;border:1px solid #ddd}
+.header-controls-web2 select{padding:8px;border-radius:8px;border:1px solid #ddd}
+.result-count{font-size:13px;color:var(--muted-web2)}
+
+.grid-web2{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:16px}
+.card-web2{background:var(--card-web2);padding:12px;border-radius:10px;display:flex;gap:12px;align-items:flex-start;border:1px solid #eee}
+.thumb-web2{width:64px;height:64px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px}
+.title-web2{font-weight:600}
+.small-web2{font-size:13px;color:var(--muted-web2)}
+.desc-web2{font-size:13px;color:#333;margin-top:6px}
+.cat-tag-web2{display:inline-block;padding:4px 8px;border-radius:999px;background:#f0f8ff;color:#0b5; font-size:12px;margin-top:6px}
+.meta-web2{margin-left:auto;text-align:right}
+.controls-web2{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.qty-controls-web2{display:flex;gap:6px;align-items:center}
+.btn-qty-web2{padding:6px 8px;border-radius:6px;border:1px solid #ddd;background:#fff}
+
+/* AJUSTE para reducir el ancho del input de cantidad en la tarjeta */
+.qty-controls-web2 input[type="number"] {
+    width: 36px; 
+    padding: 6px 4px; 
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+/* FIN AJUSTE */
+
+.btn-web2{padding:8px 12px;border-radius:8px;border:none;background:var(--accent-web2);color:#fff}
+.btn-web2.ghost-web2{background:#fff;border:1px solid #ddd;color:#111}
+
+.cart-toggle-web2{position:fixed;right:18px;top:18px;padding:8px 12px;border-radius:999px;background:var(--accent-web2);color:#fff;border:none;z-index:20}
+.cart-web2{position:fixed;right:0;top:0;height:100%;width:360px;background:#fff;box-shadow:-20px 0 40px rgba(0,0,0,0.08);transform:translateX(100%);transition:transform .28s ease;padding:12px;z-index:60;right:-420px;width:380px;box-shadow:-8px 0 30px rgba(2,6,23,0.12);overflow:auto}
+.cart-web2.open{transform:translateX(0);right:0}
+.cart-header-web2{display:flex;justify-content:space-between;align-items:center}
+.cart-item-web2{display:flex;justify-content:space-between;padding:8px 4px;border-bottom:1px solid #f0f0f0}
+.cart-total-web2{padding:12px 0;font-weight:700}
+.cart-actions-web2{display:flex;gap:8px}
+.backdrop-web2{position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.3);z-index:50}
+.toast-container-web2{position:fixed;right:18px;bottom:18px;z-index:70}
+.toast-web2{background:rgba(15,23,42,0.95);color:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 20px rgba(2,6,23,0.18);opacity:0;transform:translateY(8px);transition:opacity .28s,transform .28s}
+.toast-web2.show{opacity:1;transform:translateY(0)}
+.out-web2{opacity:0.5}
+.line-discount-web2{color:green;font-size:13px;margin-top:6px}
+.line-hint-web2{font-size:12px;color:#2b6cb0;margin-top:4px}
